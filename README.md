@@ -2,7 +2,7 @@
 
 Davidson Open University
 
-These are the ten online lab notebooks for **PHY 107 General Practical Physics I**. Each lab goes with one unit of the Moodle course. Every lab pairs a free **open educational resource (OER) simulation** (PhET, Open Source Physics @ Singapore or Virtual Labs India) with a **Python notebook** where you record, analyse and check your results. You run the notebooks in your web browser with **Google Colab** (free, nothing to install) or offline on your own computer with **Jupyter**.
+These are the six online lab notebooks for **PHY 107 General Practical Physics I**. Each lab goes with one unit of the Moodle course. Every lab pairs a free **open educational resource (OER) simulation** (PhET, Open Source Physics @ Singapore or Virtual Labs India) with a **Python notebook** where you record, analyse and check your results. You run the notebooks in your web browser with **Google Colab** (free, nothing to install) or offline on your own computer with **Jupyter**.
 
 ## The labs
 
@@ -14,10 +14,8 @@ These are the ten online lab notebooks for **PHY 107 General Practical Physics I
 | Lab 4: Oscillations and Resonance | Unit 4: Electrical and mechanical resonant systems | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab4-Oscillations-and-Resonance.ipynb) |
 | Lab 5: Lenses, Refraction and Cooling | Unit 5: Light and heat | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab5-Lenses-Refraction-and-Cooling.ipynb) |
 | Lab 6: Pressure, Flow and Viscosity | Unit 6: Viscosity and fluids | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab6-Pressure-Flow-and-Viscosity.ipynb) |
-| Lab 7: Levers, Pulleys and Gears | Unit 7: Designing and building simple mechanical systems | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab7-Levers-Pulleys-and-Gears.ipynb) |
-| Lab 8: Static and Kinetic Friction | Unit 8: Friction and wear | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab8-Static-and-Kinetic-Friction.ipynb) |
-| Lab 9: Lubrication, Viscosity and Bearings | Unit 9: Lubrication and bearings | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab9-Lubrication-Viscosity-and-Bearings.ipynb) |
-| Lab 10: Integrated Investigation | Unit 10: Applying mechanics to solve practical problems | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Davidson-Open-University/phy107-labs/blob/main/notebooks/PHY107-Lab10-Integrated-Investigation.ipynb) |
+
+The `notebooks/retired` folder keeps the labs for units that are no longer part of the course.
 
 ## What is in each lab
 
